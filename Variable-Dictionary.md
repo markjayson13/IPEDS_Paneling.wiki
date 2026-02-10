@@ -18,6 +18,8 @@ Use this page to find original variable names and meanings.
 2. Search `varName` (exact) or keyword in `varTitle` / `longDescription`.
 3. Check `source_file` and `years` for context and coverage.
 
+***
+
 ## How This Dictionary Was Built
 
 Source script:
@@ -27,4 +29,3 @@ Run locally:
 ```bash
 export IPEDS_ROOT="/path/to/IPEDS_Paneling"
 python3 "$IPEDS_ROOT/Variable references/panel_var_reference.py"
-
