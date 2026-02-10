@@ -1,12 +1,30 @@
-## Variable Dictionary (for Custom Panel Selection)
+# Data Dictionary 
 
-Before selecting variables, check the dictionary to confirm exact `varName`, meaning, and year coverage.
+Use this page to find original variable names and meanings.
 
-### Dictionary files
-- Full workbook: `Variable references/panel_var_reference.xlsx`
-- Build script: `Variable references/panel_var_reference.py`
+## Files
+- Full workbook (all source sheets): `panel_var_reference.xlsx`
+- Searchable flat file: `panel_var_reference_lookup.csv`
 
-### Rebuild dictionary workbook (optional)
+## Fields
+- `source_file`: IPEDS component/source
+- `varName`: original variable name
+- `varTitle`: short label
+- `longDescription`: detailed definition
+- `years`: years available
+
+## How to use
+1. Open `panel_var_reference_lookup.csv`.
+2. Search `varName` (exact) or keyword in `varTitle` / `longDescription`.
+3. Check `source_file` and `years` for context and coverage.
+
+## How This Dictionary Was Built
+
+Source script:
+- `Variable references/panel_var_reference.py`
+
+Run locally:
 ```bash
 export IPEDS_ROOT="/path/to/IPEDS_Paneling"
 python3 "$IPEDS_ROOT/Variable references/panel_var_reference.py"
+
