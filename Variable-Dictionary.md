@@ -3,8 +3,8 @@
 Use this page to find original variable names and meanings.
 
 ## Files
-- Full workbook (all source sheets): `panel_var_reference.xlsx`
-- Searchable flat file: `panel_var_reference_lookup.csv`
+- Full workbook (all source sheets): [panel_var_reference.xlsx](https://github.com/markjayson13/IPEDS_Paneling/blob/main/Variable%20references/panel_var_reference.xlsx)
+- Searchable flat file: [panel_var_reference_lookup.csv](https://github.com/markjayson13/IPEDS_Paneling/blob/main/Variable%20references/panel_var_reference_lookup.csv)
 
 ## Fields
 - `source_file`: IPEDS component/source
