@@ -1,6 +1,6 @@
 
 
-## Custom Panel Guide
+# Custom Panel Guide
 
 Use this guide to export only variables you need.
 
@@ -11,14 +11,28 @@ Pick one input panel:
 - Analysis-ready (recommended): `Panels/panel_wide_analysis_2004_2023.parquet`
 - Broad full panel (includes 2024): `Panels/2004_2024_IPEDS_clean_Panel_DS.parquet`
 
-## Variable Selection
+# Variable Selection
 
-You can provide variables in two ways:
+Before selecting variables, check the dictionary to confirm exact `varName`, meaning, and year coverage.
+
+## Dictionary files
+- Full workbook: `Variable references/panel_var_reference.xlsx`
+- Build script: `Variable references/panel_var_reference.py`
+
+### Rebuild dictionary workbook (optional)
+```bash
+export IPEDS_ROOT="/path/to/IPEDS_Paneling"
+python3 "$IPEDS_ROOT/Variable references/panel_var_reference.py"
+```
+
+## You can provide variables in two ways:
 
 - File-based: `Customize_Panel/selectedvars.txt` (included in this repo)
 - Inline list: `--vars "INSTNM,SECTOR,TUITION1,PELL_RECP"`
 
 `UNITID` and `year` are always included automatically.
+
+# Exporting
 
 ## Export Custom Panel as Parquet
 
