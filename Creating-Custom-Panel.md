@@ -1,0 +1,46 @@
+
+
+## Custom Panel Guide
+
+Use this guide to export only variables you need.
+
+## Inputs You Can Use
+
+Pick one input panel:
+
+- Analysis-ready (recommended): `Panels/panel_wide_analysis_2004_2023.parquet`
+- Broad full panel (includes 2024): `Panels/2004_2024_IPEDS_clean_Panel_DS.parquet`
+
+## Variable Selection
+
+You can provide variables in two ways:
+
+- File-based: `Customize_Panel/selectedvars.txt` (included in this repo)
+- Inline list: `--vars "INSTNM,SECTOR,TUITION1,PELL_RECP"`
+
+`UNITID` and `year` are always included automatically.
+
+## Export Custom Panel as Parquet
+
+```bash
+export IPEDS_ROOT="/path/to/IPEDS_Paneling"
+
+python3 Scripts/06_build_custom_panel.py \
+  --input "$IPEDS_ROOT/Panels/panel_wide_analysis_2004_2023.parquet" \
+  --vars-file "$IPEDS_ROOT/Customize_Panel/selectedvars.txt" \
+  --years "2004:2023" \
+  --format parquet \
+  --output "$IPEDS_ROOT/Panels/custom_panel_2004_2023.parquet"
+```
+
+## Export the Same Custom Panel as CSV
+```bash
+export IPEDS_ROOT="/path/to/IPEDS_Paneling"
+
+python3 Scripts/06_build_custom_panel.py \
+  --input "$IPEDS_ROOT/Panels/panel_wide_analysis_2004_2023.parquet" \
+  --vars-file "$IPEDS_ROOT/Customize_Panel/selectedvars.txt" \
+  --years "2004:2023" \
+  --format csv \
+  --output "$IPEDS_ROOT/Panels/custom_panel_2004_2023.csv"
+```
