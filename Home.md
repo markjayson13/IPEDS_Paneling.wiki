@@ -25,4 +25,4 @@ Optional analysis-focused output:
 ## Start Here
 
 - New users: go to **[Quick Start](https://github.com/markjayson13/IPEDS_Paneling/wiki/Quick-Start)**
-- Building smaller extracts: go to **Custom Panel Guide**
+- Building smaller extracts: go to **[Custom Panel Guide](https://github.com/markjayson13/IPEDS_Paneling/wiki/Creating-Custom-Panel)**
