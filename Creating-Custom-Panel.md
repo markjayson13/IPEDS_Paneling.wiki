@@ -45,8 +45,10 @@ python3 Scripts/06_build_custom_panel.py \
   --output "$IPEDS_ROOT/Panels/custom_panel_2004_2023.csv"
 ```
 
+***
+
 ## Common Issues
 
-Missing variables: use --strict to fail immediately and identify bad names.
+> Missing variables: use --strict to fail immediately and identify bad names.
 
-Wrong path: confirm IPEDS_ROOT points to your local project/data root.
+> Wrong path: confirm IPEDS_ROOT points to your local project/data root.
